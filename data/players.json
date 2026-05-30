@@ -1,0 +1,52 @@
+{
+  "PS4|577845112260588189|0": {
+    "primary_id": "PS4|577845112260588189|0",
+    "name": "Major_H_Dog",
+    "aggression_avg": 0.4961712605754682,
+    "efficiency_avg": 0.40308988764044945,
+    "risk_avg": 0.45,
+    "boost_efficiency_avg": 0.5233969389119102,
+    "demo_rate": 0.0,
+    "shot_rate": 0.0793922271580056,
+    "touch_rate": 3.5329541085312495,
+    "aggression_var": 3.298330255716964e-05,
+    "efficiency_var": 0.02113103222446661,
+    "matches_seen": 1,
+    "last_seen": 1779592922.9506657,
+    "estimated_rank": "Gold / Platinum",
+    "matchups": {
+      "Epic|5224f310517b4d699395420981ca0ffb|0": {
+        "wins": 1,
+        "losses": 0
+      }
+    },
+    "playstyle": "Balanced",
+    "confidence": "low",
+    "confidence_quality": "low"
+  },
+  "PS4|7623512478169618043|0": {
+    "primary_id": "PS4|7623512478169618043|0",
+    "name": "temp-*********",
+    "aggression_avg": 0.5315876478666403,
+    "efficiency_avg": 0.4337703435804702,
+    "risk_avg": 0.45695960665954494,
+    "boost_efficiency_avg": 0.5335903899890657,
+    "demo_rate": 0.0361197752340257,
+    "shot_rate": 0.1444791009361028,
+    "touch_rate": 2.8534622434880306,
+    "aggression_var": 0.0022450038699304464,
+    "efficiency_var": 0.009869326626260184,
+    "matches_seen": 1,
+    "last_seen": 1779593435.0778909,
+    "estimated_rank": "Gold / Platinum",
+    "matchups": {
+      "Epic|5224f310517b4d699395420981ca0ffb|0": {
+        "wins": 1,
+        "losses": 0
+      }
+    },
+    "playstyle": "Balanced",
+    "confidence": "low",
+    "confidence_quality": "low"
+  }
+}

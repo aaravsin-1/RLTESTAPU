@@ -1,0 +1,181 @@
+[
+  {
+    "guid": "match_1779592925",
+    "timestamp": 1779592925.9400733,
+    "won": true,
+    "team_score": 5,
+    "opp_score": 0,
+    "goals": 5,
+    "shots": 11,
+    "assists": 0,
+    "saves": 2,
+    "demos": 0,
+    "touches": 110,
+    "score": 1073,
+    "aggression": 0.8,
+    "efficiency": 0.3181818181818182,
+    "risk": 0.1636363636363636,
+    "boost_eff": 0.41394632991318075,
+    "shot_accuracy": 0.45454545454545453,
+    "duration_secs": 380,
+    "arena": "Underwater_GRS_P",
+    "moments": [
+      {
+        "type": "overcommit",
+        "icon": "\u26a0",
+        "time": "4:18",
+        "description": "Your touch at 4:18 remaining led to a conceded goal within 12s \u2014 possible overcommit.",
+        "severity": "bad"
+      },
+      {
+        "type": "overcommit",
+        "icon": "\u26a0",
+        "time": "4:10",
+        "description": "Your touch at 4:10 remaining led to a conceded goal within 12s \u2014 possible overcommit.",
+        "severity": "bad"
+      },
+      {
+        "type": "overcommit",
+        "icon": "\u26a0",
+        "time": "1:49",
+        "description": "Your touch at 1:49 remaining led to a conceded goal within 12s \u2014 possible overcommit.",
+        "severity": "bad"
+      },
+      {
+        "type": "good_read",
+        "icon": "\u2713",
+        "time": "4:17",
+        "description": "Your touch at 4:17 remaining contributed to a goal within 12s \u2014 good read.",
+        "severity": "good"
+      },
+      {
+        "type": "good_read",
+        "icon": "\u2713",
+        "time": "4:07",
+        "description": "Your touch at 4:07 remaining contributed to a goal within 12s \u2014 good read.",
+        "severity": "good"
+      },
+      {
+        "type": "good_read",
+        "icon": "\u2713",
+        "time": "3:57",
+        "description": "Your touch at 3:57 remaining contributed to a goal within 12s \u2014 good read.",
+        "severity": "good"
+      },
+      {
+        "type": "pattern",
+        "icon": "\ud83d\udcca",
+        "time": "\u2013",
+        "description": "More positive touches (5) than negative (4) \u2014 decision-making was solid.",
+        "severity": "good"
+      }
+    ],
+    "strengths": [
+      "2 saves \u2014 solid defensive positioning.",
+      "Multiple positive touch sequences \u2014 good decision-making."
+    ],
+    "weaknesses": [
+      "3 touches led to conceded goals \u2014 watch overcommitting."
+    ],
+    "drills": [
+      {
+        "title": "Touch Quality",
+        "why": "Touches aren't producing enough value \u2014 too many neutral touches.",
+        "drills": [
+          "Dribbling + carry \u2192 shot combo drills",
+          "Wall play workshop maps",
+          "No-bounce challenge: control every touch"
+        ],
+        "time": "20 min",
+        "key": "efficiency"
+      }
+    ],
+    "motivator": "First win recorded. The system is now learning your baseline \u2014 tips improve each match."
+  },
+  {
+    "guid": "match_1779593438",
+    "timestamp": 1779593438.0620158,
+    "won": true,
+    "team_score": 6,
+    "opp_score": 3,
+    "goals": 6,
+    "shots": 7,
+    "assists": 0,
+    "saves": 1,
+    "demos": 2,
+    "touches": 112,
+    "score": 1030,
+    "aggression": 0.8112185182458499,
+    "efficiency": 0.2997448979591837,
+    "risk": 0.544926263971262,
+    "boost_eff": 0.3936725663716814,
+    "shot_accuracy": 0.8571428571428571,
+    "duration_secs": 418,
+    "arena": "Underwater_GRS_P",
+    "moments": [
+      {
+        "type": "overcommit",
+        "icon": "\u26a0",
+        "time": "4:54",
+        "description": "Your touch at 4:54 remaining led to a conceded goal within 12s \u2014 possible overcommit.",
+        "severity": "bad"
+      },
+      {
+        "type": "overcommit",
+        "icon": "\u26a0",
+        "time": "4:25",
+        "description": "Your touch at 4:25 remaining led to a conceded goal within 12s \u2014 possible overcommit.",
+        "severity": "bad"
+      },
+      {
+        "type": "overcommit",
+        "icon": "\u26a0",
+        "time": "3:23",
+        "description": "Your touch at 3:23 remaining led to a conceded goal within 12s \u2014 possible overcommit.",
+        "severity": "bad"
+      },
+      {
+        "type": "good_read",
+        "icon": "\u2713",
+        "time": "3:26",
+        "description": "Your touch at 3:26 remaining contributed to a goal within 12s \u2014 good read.",
+        "severity": "good"
+      },
+      {
+        "type": "good_read",
+        "icon": "\u2713",
+        "time": "2:45",
+        "description": "Your touch at 2:45 remaining contributed to a goal within 12s \u2014 good read.",
+        "severity": "good"
+      },
+      {
+        "type": "good_read",
+        "icon": "\u2713",
+        "time": "2:26",
+        "description": "Your touch at 2:26 remaining contributed to a goal within 12s \u2014 good read.",
+        "severity": "good"
+      }
+    ],
+    "strengths": [
+      "Shot accuracy 86% \u2014 converting looks well.",
+      "Multiple positive touch sequences \u2014 good decision-making."
+    ],
+    "weaknesses": [
+      "3 touches led to conceded goals \u2014 watch overcommitting."
+    ],
+    "drills": [
+      {
+        "title": "Touch Quality",
+        "why": "Touches aren't producing enough value \u2014 too many neutral touches.",
+        "drills": [
+          "Dribbling + carry \u2192 shot combo drills",
+          "Wall play workshop maps",
+          "No-bounce challenge: control every touch"
+        ],
+        "time": "20 min",
+        "key": "efficiency"
+      }
+    ],
+    "motivator": "First win recorded. The system is now learning your baseline \u2014 tips improve each match."
+  }
+]
